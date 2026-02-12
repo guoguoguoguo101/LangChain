@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: LangChain
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/langchain
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+server:
+  port: 8080
+
+mybatis:
+  mapper-locations: classpath*:mappers/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+
+llm:
+  # 可按需修改为你自己的本地/代理 LLM 服务
+  base-url: http://langchain4j.dev/demo/openai/v1
+  api-key: demo
+  model-name: gpt-4o-mini
+
+
